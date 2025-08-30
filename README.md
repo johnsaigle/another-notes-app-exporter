@@ -1,6 +1,6 @@
 # Another Notes App to Markdown
 
-Converts exported JSON from Another Notes App for Android to Markdown files.
+Converts exported JSON from [Another Notes App](https://github.com/maltaisn/another-notes-app) for Android to Markdown files.
 
 ## Usage
 
